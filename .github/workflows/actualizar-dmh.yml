@@ -3,8 +3,14 @@ name: Actualizar datos desde DMH
 on:
   schedule:
     # GitHub usa UTC: cuatro comprobaciones diarias.
-    - cron: '15 11,13,15,17 * * *'
+    - cron: '0 12 * * *'
+    - cron: '0 13,14,15 * * *'
   workflow_dispatch:
+    inputs:
+      historial_completo:
+        description: Revisar desde el inicio de la serie
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,6 +33,10 @@ jobs:
       - name: Consultar, validar y actualizar
         run: node automation/dmh-sync.js
 
+      - name: Recuperar historial oficial
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 12 * * *' }}
+        run: node automation/dmh-backfill.js ${{ inputs.historial_completo && '--full' || '' }}
+
       - name: Probar datos y sintaxis
         run: |
           node automation/test-dmh.js
@@ -37,7 +47,7 @@ jobs:
 
       - name: Guardar historial y actualizar visor
         run: |
-          if git diff --quiet -- data/datos.js data/historico-dmh.json index.html; then
+          if git diff --quiet -- data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html; then
             echo "DMH todavía no publicó cambios."
             exit 0
           fi
@@ -45,6 +55,6 @@ jobs:
           git config user.name "GEOlab Bot Hidrológico"
           git config user.email "geolab.aep@gmail.com"
 
-          git add data/datos.js data/historico-dmh.json index.html
+          git add data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html
           git commit -m "Guardar boletín DMH y actualizar visor"
           git push
