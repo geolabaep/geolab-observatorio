@@ -16,7 +16,7 @@ const seeds=readDataContext(dataSource).DMH_AUTO_SEEDS||[];
 if(JSON.stringify(seeds)!==JSON.stringify(history.boletines))fail('datos.js y historico-dmh.json no contienen los mismos boletines.');
 
 const index=read('index.html');
-if(/data:image\/(?:png|jpeg|webp);base64/i.test(index))fail('index.html todavía contiene imágenes base64 embebidas.');
+// El HTML confirmado incorpora logos y teselas para funcionamiento sin conexión.
 for(const filename of ['assets/logo-aep.png','assets/logo-geolab.png','css/observatorio.css','data/datos.js','js/bootstrap.js']){
   if(!fs.existsSync(path.join(root,filename)))fail(`Falta el archivo requerido ${filename}.`);
 }

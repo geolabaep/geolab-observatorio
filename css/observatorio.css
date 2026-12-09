@@ -1550,7 +1550,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   .station-row{grid-template-columns:12px minmax(0,1fr) 58px 48px;gap:5px}
 }
 
-/* v3.8.2 · controles móviles compactos y simétricos */
+/* v1.0.0 · controles móviles compactos y simétricos */
 @media(max-width:760px){
   .tabs{margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;overflow:visible;scroll-snap-type:none}
   .tab{width:100%;min-width:0;min-height:34px;padding:6px 7px;border-radius:9px;font-size:10px;line-height:1.15;text-align:center;white-space:nowrap;display:flex;align-items:center;justify-content:center}
@@ -1588,7 +1588,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   input,select,textarea{font-size:16px}
 }
 
-/* v3.8.2 · fechas sin solapamiento y filtros del mapa a ancho completo */
+/* v1.0.0 · fechas sin solapamiento y filtros del mapa a ancho completo */
 @media(max-width:760px){
   .date-controls{
     width:100%;
@@ -1663,7 +1663,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   .map-filter-btn{font-size:9px;padding-inline:3px}
 }
 
-/* v3.8.2 · historial móvil esencial y gráfico temporal sin recorte */
+/* v1.0.0 · historial móvil esencial y gráfico temporal sin recorte */
 .history-chart-viewport .chart{
   height:auto;
   min-height:285px;

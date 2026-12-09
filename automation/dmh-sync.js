@@ -111,7 +111,7 @@ async function fetchHtml(attempt=1){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
   try{
     const response=await fetch(sourceRequestUrl(attempt),{signal:controller.signal,cache:'no-store',headers:{
-      'user-agent':'GEOlab-Observatorio-Hidrologico/3.7 (+https://geolabaep.github.io/)',
+      'user-agent':'GEOlab-Observatorio-Hidrologico/3.7 (+https://geolabaep.github.io/geolab-observatorio/)',
       'accept':'text/html','cache-control':'no-cache, no-store, max-age=0','pragma':'no-cache'
     }});
     if(!response.ok)throw new Error(`DMH respondió HTTP ${response.status}.`);return await response.text();

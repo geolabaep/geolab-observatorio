@@ -1,32 +1,22 @@
-# Observatorio Hidrológico — paquete basado en tu HTML
+# GEOlab Observatorio
 
-**Acceso:** https://geolabaep.github.io/
+Agencia Espacial del Paraguay (AEP) | GEOlab, Laboratorio de Observación de la Tierra y Sistemas de Información Geográfica.
 
-Base exclusiva: `Vista_previa_Observatorio(1).html`, enviado por la usuaria el 27/10/2026. No se sustituyeron el diseño, las funciones ni las series por archivos de paquetes anteriores. El contenido visual y los scripts originales se conservaron; únicamente se extrajo el bloque de datos a `data/datos.js` y se agregó el lector de totales de Analytics.
+Plataforma de monitoreo y análisis territorial mediante información hidrométrica, imágenes satelitales y herramientas geoespaciales.
 
-## Subir a GitHub
+## Observatorios
 
-1. Extraer el ZIP y abrir `sitio`.
-2. En https://github.com/geolabaep/geolabaep.github.io elegir **Add file → Upload files**.
-3. Subir todo el CONTENIDO de `sitio`, incluida `.github`, a la raíz. No subir la carpeta contenedora ni el ZIP. No borrar previamente el repositorio.
-4. Guardar con **Commit changes**. Los archivos antiguos de css, assets y vendor pueden permanecer: este index conserva los recursos del HTML incorporados y no los carga.
-5. En **Settings → Pages → Source** seleccionar **GitHub Actions**.
-6. En **Actions → Publicar observatorio → Run workflow**, ejecutar y esperar a que termine correctamente.
-7. En **Actions → Actualizar visualizaciones → Run workflow**, ejecutar la consulta. Después se ejecuta Publicar observatorio automáticamente.
-8. Abrir https://geolabaep.github.io/ y recargar con Ctrl+F5.
+Versión pública 1.0.0 de ambos observatorios. La numeración de publicación no modifica las series históricas.
 
-## Visualizaciones
+- [Observatorio Hidrológico del Paraguay](https://geolabaep.github.io/geolab-observatorio/): niveles, variaciones, series históricas y monitoreo de estaciones.
+- [Observatorio de Inundaciones](https://geolabaep.github.io/geolab-observatorio/inundaciones/): exposición topográfica, escenarios de crecida y contraste con Sentinel-1 y Sentinel-2.
 
-Requiere la variable `GA4_PROPERTY_ID=560217022` y el secreto `GA4_SERVICE_ACCOUNT_JSON` ya configurados en GitHub. La clave privada no está en el paquete. Si la consulta termina bien, `data/visualizaciones.json` cambia a `status: ready` y muestra today, week y month. Las visitas se consultan cada seis horas y pueden tener demora. Se cuentan visualizaciones, incluidas repeticiones, no personas únicas.
+## Datos y metodología
 
-El HTML recibido tenía la tarjeta pero no el lector de este archivo. Se agregó `js/site-views.js`. La prueba real de acceso a Analytics todavía debe ejecutarse en GitHub: este paquete no contiene estadísticas inventadas.
+Fuente hidrométrica: DMH/DINAC. Consultas programadas a las 09:00, 10:00, 11:00 y 12:00 (Paraguay), sujetas a disponibilidad de la fuente y ejecución de GitHub Actions. La recuperación histórica conserva registros oficiales sin interpolar ausencias.
 
-## Datos y actualizaciones
+Fuentes complementarias: Copernicus, Microsoft Planetary Computer, AWS Terrain Tiles, OpenStreetMap y Esri.
 
-Se conservaron exactamente los datos del HTML recibido: 98 boletines automáticos, hasta 27/10/2026, además de sus series base y lecturas recuperadas incorporadas. Las fechas reales por estación se conservan. La automatización DMH continúa actualizando el bloque externo de datos cuatro veces al día. Los registros históricos recuperados que están dentro del HTML se conservan sin cambios.
+Las estimaciones topográficas y la detección satelital son experimentales; no constituyen pronósticos ni sustituyen estudios hidrodinámicos o protocolos de emergencia.
 
-Si subís este paquete después de que el repositorio incorpore boletines posteriores al 27/10, no sobrescribas esos datos con una versión más antigua.
-
-## Verificación
-
-Se comprobó la equivalencia exacta entre el HTML recibido y el index publicado al revertir las dos adaptaciones indicadas, la sintaxis de sus 13 scripts y el formato del historial. El SHA-256 de la fuente se registra en version.json. No se ha realizado una prueba visual en un navegador ni se ha verificado la conexión privada real de Analytics.
+Desarrollado por Ing. Thanya Idoyaga.
