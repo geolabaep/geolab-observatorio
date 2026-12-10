@@ -1,1 +1,10 @@
-{"status":"pending","today":null,"week":null,"month":null,"updatedAt":null}
+{
+  "status": "ready",
+  "source": "Google Analytics 4",
+  "metric": "screenPageViews",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T07:44:24.967Z",
+  "today": 0,
+  "week": 84,
+  "month": 583
+}
