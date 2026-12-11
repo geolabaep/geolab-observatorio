@@ -2040,3 +2040,73 @@ header{padding:16px 22px 12px}
 .popup-clean .popup-mini-trend-head,.popup-clean .popup-mini-trend-head b{color:#e7eff5!important}
 .popup-clean .popup-mini-trend-head span{color:#b9cbd7!important;font-size:10px}
 .popup-clean .popup-mini-trend svg{display:block;width:100%;height:auto;min-height:85px}
+
+/* GEOlab · adaptación móvil 2026-12-11. Escritorio sin cambios. */
+.mobile-hydro-nav,.mobile-hydro-key,.mobile-hydro-back{display:none}
+@media (max-width:760px){
+ html,body{width:100%;max-width:100%;overflow-x:clip}
+ body{min-height:100dvh;height:auto;overflow-y:auto}
+ #app{display:block;height:auto;min-height:100dvh}
+ #app>header{padding:10px 12px 8px}
+ .top{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+ .brand{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;align-items:center;min-width:0}
+ .logos{display:flex;flex-direction:column;align-items:center;justify-content:center;width:74px;min-height:0;gap:6px;padding:0 8px 0 0;border-right:1px solid var(--line)}
+ .logos .logo-box,.logos .logo-box.logo-aep,.logos .logo-box.logo-geo{width:62px;height:29px;min-height:0}
+ .logos .logo-box img,.logos .logo-aep img,.logos .logo-geo img{width:auto;height:auto;max-width:62px;max-height:28px;object-fit:contain}
+ .brand-text{min-width:0}.brand-text h1{font-size:clamp(16px,4.8vw,21px);line-height:1.18;overflow-wrap:normal;margin:0 0 4px}
+ .brand-text .sub{font-size:10px;line-height:1.4}
+ .header-meta{display:flex!important;gap:6px;align-items:center;justify-content:space-between;margin:0!important;padding:4px 0;overflow:visible}
+ .header-info-card{min-width:0;gap:8px;flex-wrap:wrap}.header-info-card strong{font-size:10px}.header-info-card span{font-size:9px}
+ .views-mobile-toggle{min-height:44px;font-size:11px;padding:8px;white-space:normal;text-align:center;max-width:115px}
+ .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:5px 0 0;padding:0;overflow:visible}
+ .tabs>.tab{order:-1;grid-column:span 3;min-height:44px;white-space:normal;line-height:1.25;font-size:12px;padding:7px 5px}
+ .tabs>a{grid-column:span 2;min-width:0;min-height:42px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;white-space:normal;overflow-wrap:anywhere;font-size:10px!important;padding:5px!important;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#ffffff05}
+ #screen-monitor.active{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto auto;gap:0;min-width:0}
+ .mobile-hydro-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#102c40;border-bottom:1px solid var(--line);padding:5px 10px}
+ .mobile-hydro-nav>span{font-size:12px;color:#b6cbd6;font-weight:600}
+ .mobile-hydro-nav a,.mobile-hydro-back a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;background:#16465e;border:1px solid #416478;border-radius:8px;color:#eef8ff;text-decoration:none;font-size:12px;font-weight:650}
+ #map{width:100%;height:54dvh;min-height:340px;max-height:540px;scroll-margin-top:8px}
+ #sidebar-monitor{width:100%;min-width:0;max-width:none;max-height:none;overflow:visible;scroll-margin-top:8px}
+ .sidebar .station-list{overflow:visible;max-height:none;flex:none}
+ .map-filter-box{max-width:none;width:100%;min-width:0}
+ .metrics.compact-metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .metric.mini{min-height:64px;padding:7px 3px}.metric.mini b{font-size:17px}.metric.mini span{font-size:9px;line-height:1.2;overflow-wrap:anywhere}
+ .map-filter-btn,.consult-day,.consult-month-head button,.consult-calendar summary,.consult-latest{min-height:44px}
+ .station-row{min-height:52px;grid-template-columns:14px minmax(0,1fr) minmax(54px,65px) minmax(48px,65px);gap:5px;padding:8px 5px}
+ .station-name{font-size:12px;white-space:normal;overflow-wrap:anywhere}.station-value,.station-change{font-size:11px}
+ .leaflet-control-zoom a{width:44px!important;height:44px!important;line-height:44px!important}
+ .leaflet-control-layers-toggle{width:44px!important;height:44px!important}
+ .basemap-picker{min-width:0;max-width:min(210px,calc(100vw - 100px));padding:6px}.basemap-picker select{font-size:13px!important;min-height:44px}
+ .map-legend{max-width:calc(100vw - 30px)!important;width:auto!important}.map-legend-quality,.map-legend .legend-records-bottom{display:none!important}
+ .leaflet-control-attribution{max-width:calc(100vw - 24px);white-space:normal;font-size:9px}
+ .mobile-hydro-key{display:block;background:#102c40;padding:0 12px;border-bottom:1px solid var(--line);color:#dce7ef;font-size:12px}
+ .mobile-hydro-key summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-weight:650}
+ .mobile-hydro-key summary:after{content:'▾';font-size:16px}.mobile-hydro-key[open] summary:after{content:'▴'}
+ .mobile-hydro-key .key-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 0 12px;line-height:1.4}.mobile-hydro-key .key-grid span{display:flex;gap:6px;align-items:flex-start;min-width:0}.mobile-hydro-key i{flex:none;font-style:normal;font-size:16px}
+ .mobile-hydro-back{display:flex;justify-content:flex-end;padding:8px 10px;background:#102c40;border-top:1px solid var(--line)}
+ .leaflet-popup-content{max-width:calc(100vw - 46px)!important}.popup-card.popup-clean{width:min(300px,calc(100vw - 54px));max-height:min(57dvh,440px);overflow-y:auto;overscroll-behavior:contain}.popup-clean .popup-mini-trend{min-width:0}.popup-clean .popup-action{min-height:44px}
+ .leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;line-height:36px;font-size:22px;z-index:2}
+ .workspace{padding:10px;min-width:0;max-width:100%;overflow-x:clip}.workspace>*{min-width:0;max-width:100%}
+ .control-heading,.history-toolbar,.control-filters,.history-controls-simple,.history-custom-dates,.series-export-card{min-width:0;max-width:100%}
+ .control-heading h2{font-size:21px;line-height:1.25}.control-metrics{gap:7px}.control-metric{min-width:0;padding:10px;overflow-wrap:anywhere}
+ .history-controls-simple{grid-template-columns:minmax(0,1fr)}.history-controls-simple>div:last-child{grid-column:auto}
+ .history-custom-dates{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .history-controls-simple select,.history-toolbar select,.series-export-range input,.control-filters select{width:100%;max-width:100%;min-width:0;font-size:16px!important;min-height:44px}
+ .period-chip,.series-export-card .btn,.table-page-controls .btn{min-height:44px}
+ .primary-series .history-chart-viewport,.primary-series .chart{width:100%;min-width:0;max-width:100%}.primary-series .decision-chart{width:100%!important;min-width:0!important;height:auto!important;min-height:0!important}
+ .series-export-range{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}.series-export-range>div{min-width:0}
+ .river-table-wrap,.ops-decision-matrix-wrap,.table{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+ .series-scrubber input[type=range]{min-height:44px;touch-action:pan-y}.popup-more summary,.series-display-options summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+ #views-dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 32px);overflow:auto}.views-dialog-metrics{min-width:0}
+ .app-footer{padding:10px 10px max(10px,env(safe-area-inset-bottom));font-size:10px;line-height:1.5;white-space:normal}
+}
+@media(max-width:360px){.brand{grid-template-columns:64px minmax(0,1fr);gap:8px}.logos{width:64px}.logos .logo-box,.logos .logo-box.logo-aep,.logos .logo-box.logo-geo{width:54px}.logos .logo-box img,.logos .logo-aep img,.logos .logo-geo img{max-width:54px}.header-info-card{gap:5px}.tabs>.tab{font-size:11px}.mobile-hydro-key .key-grid{grid-template-columns:1fr}.metric.mini span{font-size:8.5px}}
+
+
+.mobile-basemap-toggle{display:none}
+@media(max-width:760px){
+ .basemap-picker:not(.mobile-basemap-open){width:auto;min-width:0;max-width:none;padding:0;border:0;background:transparent;box-shadow:none}
+ .basemap-picker:not(.mobile-basemap-open)>label,.basemap-picker:not(.mobile-basemap-open)>select,.basemap-picker:not(.mobile-basemap-open)>.basemap-status{display:none!important}
+ .basemap-picker .mobile-basemap-toggle{display:block;min-height:44px;border:1px solid #91aab9;border-radius:8px;background:#fff;color:#17394a;font:650 12px system-ui;padding:8px 12px;cursor:pointer;width:100%}
+ .basemap-picker.mobile-basemap-open .mobile-basemap-toggle{margin-bottom:7px}
+}
