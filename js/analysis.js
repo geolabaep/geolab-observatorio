@@ -52,7 +52,24 @@ function minimumRecordEvents(id,cutoff=state.fechaVista){
  return result;
 }
 function recentExtremes(id,cutoff=state.fechaVista){const start=addDays(cutoff,-29);return [...recordEvents(id,cutoff).map(d=>({...d,kind:'max'})),...minimumRecordEvents(id,cutoff)].filter(d=>d.fecha>=start).sort((a,b)=>a.fecha.localeCompare(b.fecha));}
-function extremeMarkerClass(id){const events=annualExtremes(id);return events.some(d=>d.kind==='max')?'mk-record':events.length?'mk-min-record':'';}
+function stationRecordVisual(id,cutoff=state.fechaVista){
+ const events=annualExtremes(id,cutoff),rows=observedRows(id,cutoff),last=rows.at(-1);
+ return {annualMax:events.some(d=>d.kind==='max'),annualMin:events.some(d=>d.kind==='min'),aboveMax:!!recordExcess(id,last),reading:last||null};
+}
+function extremeMarkerClass(id,cutoff=state.fechaVista,d=stationData(id,cutoff)){
+ const r=stationRecordVisual(id,cutoff),classes=[];
+ if(validReading(d)&&recordExcess(id,d))classes.push('mk-record');
+ else if(r.annualMin&&!r.annualMax&&validReading(d))classes.push('mk-min-record');
+ if(r.annualMax)classes.push('mk-record-halo');
+ return classes.join(' ');
+}
+function stationRecordRowClass(id,cutoff=state.fechaVista,d=stationData(id,cutoff)){
+ const r=stationRecordVisual(id,cutoff),classes=[];
+ if(validReading(d)&&recordExcess(id,d))classes.push('station-record');
+ else if(r.annualMin&&!r.annualMax&&validReading(d))classes.push('station-min-record');
+ if(r.annualMax)classes.push('station-record-past');
+ return classes.join(' ');
+}
 function extremeSummary(id){const events=recentExtremes(id);return ['max','min'].map(kind=>events.filter(d=>d.kind===kind).at(-1)).filter(Boolean);}
 
 function annualExtremes(id,cutoff=state.fechaVista){const start=cutoff.slice(0,4)+'-01-01';return [...recordEvents(id,cutoff).map(d=>({...d,kind:'max'})),...minimumRecordEvents(id,cutoff)].filter(d=>d.fecha>=start).sort((a,b)=>a.fecha.localeCompare(b.fecha));}

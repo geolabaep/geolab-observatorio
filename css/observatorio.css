@@ -2028,3 +2028,15 @@ header{padding:16px 22px 12px}
 .consult-week,.consult-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.consult-week span{text-align:center;font-size:10px;color:var(--muted);padding:6px 0}.consult-day{min-width:0;min-height:36px;padding:0;font:600 12px Inter,sans-serif;border-radius:6px;cursor:pointer}.consult-day.available{background:#163e32;border:1px solid #498e6a;color:#b5f0cc}.consult-day.unavailable{background:#42272d;border:1px solid #81454f;color:#f3adb5;opacity:1;cursor:not-allowed}.consult-day.selected{outline:2px solid #fff;outline-offset:-3px}.consult-day.available:hover{background:#276c4c}.consult-calendar-key{display:flex;gap:18px;padding:0 12px 8px;font-size:10px}.has-data{color:#a3e5bd}.no-data{color:#f3adb5}.consult-calendar>small{display:block;padding:0 12px 12px;font-size:10px;line-height:1.5;color:var(--muted)}.consult-latest{border:0;background:none;color:#a3d7cf;font-size:10px;padding:9px 0;cursor:pointer}
 .series-export-range{display:grid;grid-template-columns:1fr 1fr;gap:12px}.series-export-range>div{min-width:0}.series-export-range label{display:block;font-size:11px;color:var(--muted);margin-bottom:5px}.series-export-range input{width:100%;min-width:0;padding:9px;border:1px solid #638497;border-radius:7px;background:#102f42;color:#eef5f8;color-scheme:dark;font-size:13px}.series-export-card #csv-range-summary{grid-column:1/-1;font-size:12px}.series-export-card .csv-error{color:#ffb2a4!important}.series-export-card button:disabled{opacity:.45;cursor:not-allowed}
 @media(max-width:760px){.consult-day{min-height:39px}.series-export-range input{min-height:44px;font-size:16px}.consult-month-head button{min-height:40px}}
+
+
+/* GEOlab: superacion actual y antecedente anual independientes. */
+.marker-dot.mk-record{background:#c4a0ed!important;color:#29133c!important;border-color:#f3e8ff!important}
+.marker-dot.mk-record-halo{box-shadow:0 0 0 3px rgba(196,160,237,.55),0 0 0 7px rgba(196,160,237,.23),0 0 15px 6px rgba(196,160,237,.48)!important}
+.marker-dot.mk-record-halo.mk-old,.marker-dot.mk-record.mk-old{border:2px dashed white!important}
+.station-row.station-record-past .station-dot{box-shadow:0 0 0 2px rgba(196,160,237,.65),0 0 8px 3px rgba(196,160,237,.4)}
+.station-row.station-record .station-dot{background:#c4a0ed!important}
+.popup-clean .popup-mini-trend{display:block;margin:10px 0;padding:9px;border-radius:10px;background:#102c40;color:#e7eff5;border:1px solid #28485c}
+.popup-clean .popup-mini-trend-head,.popup-clean .popup-mini-trend-head b{color:#e7eff5!important}
+.popup-clean .popup-mini-trend-head span{color:#b9cbd7!important;font-size:10px}
+.popup-clean .popup-mini-trend svg{display:block;width:100%;height:auto;min-height:85px}
