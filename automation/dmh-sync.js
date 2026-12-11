@@ -70,11 +70,19 @@ function readHistory(dataSource){
   history.fuente=SOURCE;
   return history;
 }
-function bulletinFromParsed(parsed){
+function bulletinFromParsed(parsed,history={boletines:[]}){
   const bulletin={fecha:parsed.latestDate,estaciones:{}};
   for(const row of parsed.observations){
     bulletin.estaciones[row.id]={nivel:row.nivel,variacion:row.variacion,fecha:row.fecha,minimo:row.minimo,maximo:row.maximo,source:SOURCE};
     if(row.id==='villa_florida'&&row.fecha<parsed.latestDate)bulletin.estaciones[row.id].estado='antiguo';
+  }
+  // Conservar la última lectura comprobada, nunca asignar la fecha del boletín a una lectura anterior.
+  const previous=history.boletines.filter(b=>b.fecha<=bulletin.fecha).slice().reverse();
+  for(const rejected of parsed.rejected||[]){
+    if(bulletin.estaciones[rejected.id])continue;
+    const old=previous.map(b=>b.estaciones[rejected.id]).find(r=>r&&r.fecha<=bulletin.fecha);
+    if(old)bulletin.estaciones[rejected.id]={...old,estado:old.fecha<bulletin.fecha?'antiguo':old.estado};
+    console.warn(`[DMH] Registro no incorporado: ${JSON.stringify(rejected)}; lectura conservada: ${old?.fecha||'ninguna'}`);
   }
   return bulletin;
 }
@@ -134,7 +142,7 @@ async function main(){
   if(!fs.existsSync(dataFile))throw new Error(`No existe el archivo de datos: ${dataFile}`);
   const parsed=await fetchLatestParsed(),originalData=fs.readFileSync(dataFile,'utf8');
   const previousBulletinCount=fs.existsSync(historyFile)?JSON.parse(fs.readFileSync(historyFile,'utf8')).boletines?.length||0:0;
-  const history=readHistory(originalData),bulletin=bulletinFromParsed(parsed),result=upsertHistory(history,bulletin);
+  const history=readHistory(originalData),bulletin=bulletinFromParsed(parsed,history),result=upsertHistory(history,bulletin);
   validateHistory(history,{minimumBulletins:previousBulletinCount});
   const renderedData=renderDataFromHistory(originalData,history);
   const historyText=JSON.stringify(history,null,2)+'\n';
@@ -149,7 +157,7 @@ async function main(){
   }
   const report={fuente:SOURCE,fecha:bulletin.fecha,fechaEsperada:paraguayToday(),estaciones:Object.keys(bulletin.estaciones).length,
     boletinesGuardados:history.boletines.length,operacion:result.mode,archivos:{historial:historyChanged,datos:dataChanged,index:indexChanged},
-    desconocidas:parsed.unknown,actualizado:historyChanged||dataChanged||indexChanged};
+    desconocidas:parsed.unknown,rechazadas:parsed.rejected||[],actualizado:historyChanged||dataChanged||indexChanged};
   console.log(JSON.stringify(report,null,2));
   if(process.env.GITHUB_STEP_SUMMARY){
     fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`## Resultado de la consulta DMH\n\n- Fecha leída: **${report.fecha}**\n- Fecha esperada en Paraguay: **${report.fechaEsperada}**\n- Estaciones reconocidas: **${report.estaciones}**\n- Operación: **${report.operacion}**\n- Archivos modificados: **${report.actualizado?'sí':'no'}**\n`);

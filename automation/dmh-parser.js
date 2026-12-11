@@ -36,7 +36,7 @@ function historical(value){const level=numeric(value),match=String(value).match(
 function parseDmhHtml(html){
   if(typeof html!=='string'||html.length<1000)throw new Error('Respuesta DMH vacía o demasiado corta.');
   if(!/ESTACIONES\s+CONVENCIONALES/i.test(text(html)))throw new Error('La página no contiene el encabezado esperado de estaciones convencionales.');
-  const observations=[],unknown=[];
+  const observations=[],unknown=[],rejected=[];
   for(const body of html.matchAll(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/gi)){
     for(const row of body[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)){
       const cells=[...row[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(cell=>text(cell[1]));
@@ -44,14 +44,14 @@ function parseDmhHtml(html){
       const nombre=cells[0],id=STATION_ALIASES[normalize(nombre)];
       if(!id){unknown.push(nombre);continue;}
       const fecha=isoDate(cells[1]),nivel=numeric(cells[2]),cm=numeric(cells[3]);
-      if(!fecha||nivel==null||cm==null)throw new Error(`Fila DMH inválida para ${nombre}.`);
+      if(!fecha||nivel==null||cm==null){rejected.push({id,nombre,fecha,nivel,cm,motivo:"Fila inválida"});continue;}
+      if(nivel < -5 || nivel > 50 || Math.abs(cm)>500){rejected.push({id,nombre,fecha,nivel,cm,motivo:"Fuera de límites de seguridad"});continue;}
       observations.push({id,nombre,fecha,nivel,variacion:Math.round(cm)/100,minimo:historical(cells[4]),maximo:historical(cells[5])});
     }
   }
   const rows=[...new Map(observations.map(item=>[item.id,item])).values()];
-  if(rows.length<30)throw new Error(`Cobertura DMH insuficiente: ${rows.length} estaciones reconocidas (mínimo 30).`);
-  if(rows.some(row=>row.nivel < -5 || row.nivel > 50 || Math.abs(row.variacion)>5))throw new Error('Se detectaron niveles o variaciones fuera de los límites de seguridad.');
-  return {observations:rows,unknown:[...new Set(unknown)],latestDate:rows.map(row=>row.fecha).sort().at(-1)};
+  if(new Set([...rows,...rejected].map(r=>r.id)).size<30 || !rows.length)throw new Error(`Cobertura DMH insuficiente: ${rows.length} estaciones válidas.`);
+  return {observations:rows,rejected,unknown:[...new Set(unknown)],latestDate:rows.map(row=>row.fecha).sort().at(-1)};
 }
 
 module.exports={STATION_ALIASES,normalize,isoDate,numeric,parseDmhHtml};

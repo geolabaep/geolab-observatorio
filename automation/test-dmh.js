@@ -11,3 +11,14 @@ assert.strictEqual(parsed.observations.find(row=>row.id==='asuncion').variacion,
 assert.throws(()=>parseDmhHtml('<h1>ESTACIONES CONVENCIONALES</h1>'),/demasiado corta/);
 console.log(JSON.stringify({pruebas:5,estaciones:parsed.observations.length,fecha:parsed.latestDate},null,2));
 
+
+const anomalous=parseDmhHtml(html.replace('1.00 m','100.00 m'));
+assert.strictEqual(anomalous.observations.length,30);
+assert.strictEqual(anomalous.rejected[0].id,'puerto_ladario');
+const {bulletinFromParsed}=require('./dmh-sync');
+const previous={boletines:[{fecha:'2026-07-19',estaciones:{puerto_ladario:{fecha:'2026-07-19',nivel:1,variacion:0}}}]};
+const partial=bulletinFromParsed(anomalous,previous);
+assert.strictEqual(partial.estaciones.puerto_ladario.fecha,'2026-07-19');
+assert.strictEqual(partial.estaciones.puerto_ladario.estado,'antiguo');
+assert.strictEqual(Object.keys(partial.estaciones).length,31);
+console.log('Aislamiento de anomalías y conservación de la lectura anterior: OK.');
