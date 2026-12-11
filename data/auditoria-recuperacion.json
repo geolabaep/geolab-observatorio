@@ -1,1 +1,258 @@
-{}
+{
+  "desde": "2026-06-06",
+  "hasta": "2026-12-11",
+  "agregados": 0,
+  "total": 0,
+  "estaciones": {
+    "puerto_ladario": {
+      "paginas": 0,
+      "completo": false
+    },
+    "puerto_murtinho": {
+      "paginas": 0,
+      "completo": false
+    },
+    "caceres": {
+      "paginas": 0,
+      "completo": false
+    },
+    "isla_margarita": {
+      "paginas": 0,
+      "completo": false
+    },
+    "fuerte_olimpo": {
+      "paginas": 0,
+      "completo": false
+    },
+    "bahia_negra": {
+      "paginas": 0,
+      "completo": false
+    },
+    "vallemi": {
+      "paginas": 0,
+      "completo": false
+    },
+    "concepcion": {
+      "paginas": 0,
+      "completo": false
+    },
+    "rosario": {
+      "paginas": 0,
+      "completo": false
+    },
+    "puerto_antequera": {
+      "paginas": 0,
+      "completo": false
+    },
+    "villeta": {
+      "paginas": 0,
+      "completo": false
+    },
+    "asuncion": {
+      "paginas": 0,
+      "completo": false
+    },
+    "ita_enramada": {
+      "paginas": 0,
+      "completo": false
+    },
+    "humaita": {
+      "paginas": 0,
+      "completo": false
+    },
+    "alberdi": {
+      "paginas": 0,
+      "completo": false
+    },
+    "pilar": {
+      "paginas": 0,
+      "completo": false
+    },
+    "puerto_tigre": {
+      "paginas": 0,
+      "completo": false
+    },
+    "salto_guaira": {
+      "paginas": 0,
+      "completo": false
+    },
+    "cde": {
+      "paginas": 0,
+      "completo": false
+    },
+    "cerrito": {
+      "paginas": 0,
+      "completo": false
+    },
+    "ita_piru": {
+      "paginas": 0,
+      "completo": false
+    },
+    "paso_patria": {
+      "paginas": 0,
+      "completo": false
+    },
+    "ayolas": {
+      "paginas": 0,
+      "completo": false
+    },
+    "panchito_lopez": {
+      "paginas": 0,
+      "completo": false
+    },
+    "coratei": {
+      "paginas": 0,
+      "completo": false
+    },
+    "ita_cora": {
+      "paginas": 0,
+      "completo": false
+    },
+    "san_cosme": {
+      "paginas": 0,
+      "completo": false
+    },
+    "encarnacion": {
+      "paginas": 0,
+      "completo": false
+    },
+    "pozo_hondo": {
+      "paginas": 0,
+      "completo": false
+    },
+    "villa_florida": {
+      "paginas": 0,
+      "completo": false
+    },
+    "estacion_arirai": {
+      "paginas": 0,
+      "completo": false
+    }
+  },
+  "errores": [
+    {
+      "id": "puerto_ladario",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "puerto_murtinho",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "caceres",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "isla_margarita",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "fuerte_olimpo",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "bahia_negra",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "vallemi",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "concepcion",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "rosario",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "puerto_antequera",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "villeta",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "asuncion",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "ita_enramada",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "humaita",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "alberdi",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "pilar",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "puerto_tigre",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "salto_guaira",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "cde",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "cerrito",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "ita_piru",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "paso_patria",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "ayolas",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "panchito_lopez",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "coratei",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "ita_cora",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "san_cosme",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "encarnacion",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "pozo_hondo",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "villa_florida",
+      "error": "Tabla vacía o formato no reconocido"
+    },
+    {
+      "id": "estacion_arirai",
+      "error": "Tabla vacía o formato no reconocido"
+    }
+  ]
+}
