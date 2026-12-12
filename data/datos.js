@@ -36199,7 +36199,7 @@ const DMH_AUTO_SEEDS = [
     estaciones: {
       puerto_ladario: {
         nivel: 1.47,
-        variacion: 0.11,
+        variacion: 0.03,
         fecha: "2026-12-11",
         minimo: {
           nivel: -0.68,
@@ -36213,7 +36213,7 @@ const DMH_AUTO_SEEDS = [
       },
       puerto_murtinho: {
         nivel: 6.01,
-        variacion: 0.25,
+        variacion: 0.12,
         fecha: "2026-12-11",
         minimo: {
           nivel: 0.53,
@@ -36339,7 +36339,7 @@ const DMH_AUTO_SEEDS = [
       },
       villeta: {
         nivel: 6.3,
-        variacion: 0.55,
+        variacion: 0.17,
         fecha: "2026-12-11",
         minimo: {
           nivel: -1.21,
@@ -36450,9 +36450,9 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
       cde: {
-        nivel: 21.65,
-        variacion: 0.74,
-        fecha: "2026-12-08",
+        nivel: 21.7,
+        variacion: 0.05,
+        fecha: "2026-12-10",
         minimo: {
           nivel: 2.71,
           fecha: "2021-07-05"
@@ -36493,7 +36493,7 @@ const DMH_AUTO_SEEDS = [
       },
       paso_patria: {
         nivel: 5.85,
-        variacion: -0.05,
+        variacion: 0,
         fecha: "2026-12-11",
         minimo: {
           nivel: 0.01,
@@ -36563,7 +36563,7 @@ const DMH_AUTO_SEEDS = [
       },
       san_cosme: {
         nivel: 9.65,
-        variacion: -0.18,
+        variacion: -0.13,
         fecha: "2026-12-11",
         minimo: {
           nivel: 0.75,

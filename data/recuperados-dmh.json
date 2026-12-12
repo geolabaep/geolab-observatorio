@@ -3270,9 +3270,45 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086088&page=1"
   },
   {
+    "id": "caceres",
+    "fecha": "2026-12-10",
+    "nivel": 2.07,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
+    "id": "paso_patria",
+    "fecha": "2026-12-10",
+    "nivel": 5.85,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086258&page=1"
+  },
+  {
+    "id": "puerto_ladario",
+    "fecha": "2026-12-10",
+    "nivel": 1.44,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082001&page=1"
+  },
+  {
+    "id": "puerto_murtinho",
+    "fecha": "2026-12-10",
+    "nivel": 5.89,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
+  },
+  {
     "id": "salto_guaira",
     "fecha": "2026-12-10",
     "nivel": 6.23,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086210&page=1"
+  },
+  {
+    "id": "san_cosme",
+    "fecha": "2026-12-10",
+    "nivel": 9.78,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086295&page=1"
+  },
+  {
+    "id": "villeta",
+    "fecha": "2026-12-10",
+    "nivel": 6.13,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086211&page=1"
   }
 ]
