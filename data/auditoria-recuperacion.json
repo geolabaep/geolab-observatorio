@@ -1,25 +1,26 @@
 {
-  "actualizadoEn": "2026-12-12T05:37:51.857Z",
+  "actualizadoEn": "2026-12-13T04:11:11.511Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-13",
-  "hasta": "2026-12-12",
+  "desde": "2026-11-14",
+  "hasta": "2026-12-13",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 6,
+  "agregados": 0,
   "total": 552,
-  "pendientes": 79,
+  "pendientes": 84,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
+      "recuperados": 0,
       "faltantesAntes": 2,
-      "faltantesDespues": 1,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "puerto_murtinho": {
@@ -27,11 +28,12 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
+      "recuperados": 0,
       "faltantesAntes": 2,
-      "faltantesDespues": 1,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "caceres": {
@@ -39,11 +41,12 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
+      "recuperados": 0,
       "faltantesAntes": 2,
-      "faltantesDespues": 1,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "isla_margarita": {
@@ -55,7 +58,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "fuerte_olimpo": {
@@ -67,7 +70,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "bahia_negra": {
@@ -79,7 +82,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "vallemi": {
@@ -95,7 +98,7 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "concepcion": {
@@ -107,7 +110,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "rosario": {
@@ -116,10 +119,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "puerto_antequera": {
@@ -131,7 +135,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "villeta": {
@@ -139,12 +143,12 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 3,
+      "recuperados": 0,
+      "faltantesAntes": 2,
       "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-12-09",
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "asuncion": {
@@ -156,7 +160,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "ita_enramada": {
@@ -165,10 +169,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "humaita": {
@@ -180,7 +185,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "alberdi": {
@@ -192,7 +197,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "pilar": {
@@ -204,7 +209,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "puerto_tigre": {
@@ -217,7 +222,7 @@
       "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-12-09",
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "salto_guaira": {
@@ -229,7 +234,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "cde": {
@@ -238,8 +243,8 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 7,
-      "faltantesDespues": 7,
+      "faltantesAntes": 8,
+      "faltantesDespues": 8,
       "fechasPendientes": [
         "2026-11-18",
         "2026-11-21",
@@ -247,7 +252,8 @@
         "2026-12-07",
         "2026-12-09",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "cerrito": {
@@ -259,7 +265,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "ita_piru": {
@@ -271,7 +277,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "paso_patria": {
@@ -279,11 +285,11 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 2,
+      "recuperados": 0,
+      "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "ayolas": {
@@ -295,7 +301,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "panchito_lopez": {
@@ -307,7 +313,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "coratei": {
@@ -319,7 +325,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "ita_cora": {
@@ -331,7 +337,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "san_cosme": {
@@ -339,11 +345,11 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 2,
+      "recuperados": 0,
+      "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "encarnacion": {
@@ -358,7 +364,7 @@
         "2026-12-04",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "pozo_hondo": {
@@ -367,14 +373,13 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesAntes": 4,
+      "faltantesDespues": 4,
       "fechasPendientes": [
-        "2026-11-13",
         "2026-12-03",
         "2026-12-09",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-13"
       ]
     },
     "villa_florida": {
@@ -386,7 +391,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-13",
         "2026-11-14",
         "2026-11-15",
         "2026-11-16",
@@ -415,7 +419,8 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "estacion_arirai": {
@@ -427,7 +432,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12"
+        "2026-12-13"
       ]
     }
   },
