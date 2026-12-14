@@ -3168,6 +3168,12 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086033&page=1"
   },
   {
+    "id": "cde",
+    "fecha": "2026-12-09",
+    "nivel": 21.37,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
     "id": "cerrito",
     "fecha": "2026-12-09",
     "nivel": 4.34,
@@ -3310,5 +3316,29 @@
     "fecha": "2026-12-10",
     "nivel": 6.13,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086211&page=1"
+  },
+  {
+    "id": "cde",
+    "fecha": "2026-12-11",
+    "nivel": 23.37,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
+    "id": "pozo_hondo",
+    "fecha": "2026-12-11",
+    "nivel": 3.46,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086067&page=1"
+  },
+  {
+    "id": "cde",
+    "fecha": "2026-12-12",
+    "nivel": 24.14,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
+    "id": "estacion_arirai",
+    "fecha": "2026-12-13",
+    "nivel": 5.11,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086029&page=1"
   }
 ]
