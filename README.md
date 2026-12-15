@@ -1,22 +1,21 @@
-# GEOlab Observatorio
+# GEOlab | Observatorios de la Agencia Espacial del Paraguay
 
-Agencia Espacial del Paraguay (AEP) | GEOlab, Laboratorio de Observación de la Tierra y Sistemas de Información Geográfica.
+Edición integral pública, versión 1.0.0. Monitoreo hidrométrico del Paraguay, estimación topográfica de inundaciones y seguimiento de las condiciones hidrológicas y meteorológicas del entorno de Cateura.
 
-Plataforma de monitoreo y análisis territorial mediante información hidrométrica, imágenes satelitales y herramientas geoespaciales.
+- [Observatorio Hidrológico](https://geolabaep.github.io/geolab-observatorio/)
+- [Observatorio de Inundaciones](https://geolabaep.github.io/geolab-observatorio/inundaciones/)
+- [Monitoreo de Cateura](https://geolabaep.github.io/geolab-observatorio/cateura/)
 
-## Observatorios
+## Fuentes y alcance
 
-Versión pública 1.0.0 de ambos observatorios. La numeración de publicación no modifica las series históricas.
+Niveles y pronósticos oficiales: DMH/DINAC. Perspectivas regionales: INA. Precipitaciones previstas: Open-Meteo. GloFAS se consulta con fines de evaluación técnica; no se muestran caudales sin validación espacial. No se inventan alturas futuras ni se completan vacíos con interpolación. Las superficies inundables son estimaciones topográficas, no observaciones satelitales ni alertas oficiales. Las referencias verticales de Cateura son históricas y no certifican el estado actual de las piletas o diques.
 
-- [Observatorio Hidrológico del Paraguay](https://geolabaep.github.io/geolab-observatorio/): niveles, variaciones, series históricas y monitoreo de estaciones.
-- [Observatorio de Inundaciones](https://geolabaep.github.io/geolab-observatorio/inundaciones/): exposición topográfica, escenarios de crecida y contraste con Sentinel-1 y Sentinel-2.
+## Mantenimiento
 
-## Datos y metodología
+GitHub Actions conserva históricos, consulta fuentes, actualiza estadísticas GA4 y publica los tres módulos. Los workflows comparten grupo de concurrencia y reintentan guardado sin push forzado. Los secretos y variables de Analytics se configuran en GitHub, nunca en archivos públicos. El documento LEEME_PRIMERO.txt contiene el procedimiento de publicación.
 
-Fuente hidrométrica: DMH/DINAC. Consultas programadas a las 09:00, 10:00, 11:00 y 12:00 (Paraguay), sujetas a disponibilidad de la fuente y ejecución de GitHub Actions. La recuperación histórica conserva registros oficiales sin interpolar ausencias.
+## Validación local
 
-Fuentes complementarias: Copernicus, Microsoft Planetary Computer, AWS Terrain Tiles, OpenStreetMap y Esri.
+`node automation/validate-repository.js`, `node automation/validate-integral.js`, `node automation/test-dmh.js`, `node automation/test-history.js`, `python automation/test-pronosticos.py`.
 
-Las estimaciones topográficas y la detección satelital son experimentales; no constituyen pronósticos ni sustituyen estudios hidrodinámicos o protocolos de emergencia.
-
-Desarrollado por Ing. Thanya Idoyaga.
+Desarrollado por Ing. Thanya Idoyaga | GEOlab · AEP.
