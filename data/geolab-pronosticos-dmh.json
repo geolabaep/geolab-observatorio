@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "issues": [
+    {
+      "issued": "2026-12-14",
+      "nextIssue": "2026-12-21",
+      "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_14dic2026-1.pdf",
+      "dates": [
+        "2026-12-21",
+        "2026-12-28"
+      ],
+      "stations": {
+        "bahia_negra": [
+          4.19,
+          4.31
+        ],
+        "concepcion": [
+          8.07,
+          8.17
+        ],
+        "asuncion": [
+          7.17,
+          7.72
+        ],
+        "alberdi": [
+          7.78,
+          7.93
+        ],
+        "pilar": [
+          7.57,
+          7.87
+        ]
+      },
+      "uncertainty": 0.2,
+      "retrievedAt": "2026-12-16T17:39:25.489270+00:00"
+    }
+  ]
+}
