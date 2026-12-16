@@ -1,0 +1,73 @@
+name: Archivar pronósticos hidrométricos GEOlab
+on:
+  workflow_run:
+    workflows: [Actualizar datos desde DMH, Actualizar pronósticos reales y Cateura]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/actualizar-geolab-pronosticos.yml'
+      - 'automation/geolab-forecast-archive.js'
+      - 'automation/geolab-dmh-weekly.py'
+  schedule:
+    - cron: '35 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: geolab-archivo-pronosticos
+  cancel-in-progress: false
+jobs:
+  archivar:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar datos y motor de pronóstico
+        run: |
+          node automation/validate-repository.js
+          node automation/validate-integral.js
+          node automation/test-geolab-archive.js
+          python automation/test-geolab-weekly.py
+      - name: Archivar predicciones antes de las fechas objetivo
+        run: node automation/geolab-forecast-archive.js
+      - name: Consultar boletín semanal oficial
+        id: weekly
+        continue-on-error: true
+        run: |
+          command -v pdftotext >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python automation/geolab-dmh-weekly.py
+      - name: Guardar exclusivamente archivos nuevos de pronósticos
+        run: |
+          for f in data/geolab-pronosticos-archivo.json data/geolab-pronosticos-dmh.json; do
+            if [ -f "$f" ]; then git add -- "$f"; fi
+          done
+          git diff --cached --quiet && exit 0
+          git config user.name 'GEOlab Bot Pronósticos'
+          git config user.email 'geolab.aep@gmail.com'
+          git commit -m 'Archivar predicciones hidrométricas y emisiones DMH'
+          for intento in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo 'Conflicto: no se sobrescribieron los registros remotos.'
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+      - name: Informar indisponibilidad del boletín externo
+        if: steps.weekly.outcome == 'failure'
+        run: |
+          echo 'DMH semanal no verificada; se conserva el archivo anterior, sujeto a vigencia. El archivo GEOlab ya fue procesado.'
+          exit 1

@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [Actualizar datos desde DMH, Actualizar visualizaciones, Actualizar pronósticos reales y Cateura]
+    workflows: [Actualizar datos desde DMH, Actualizar visualizaciones, Actualizar pronósticos reales y Cateura, Archivar pronósticos hidrométricos GEOlab]
     types: [completed]
     branches: [main]
   workflow_dispatch:
