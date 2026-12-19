@@ -1,12 +1,12 @@
 {
-  "actualizadoEn": "2026-12-19T12:45:30.812Z",
+  "actualizadoEn": "2026-12-19T16:49:43.014Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
   "desde": "2026-11-20",
   "hasta": "2026-12-19",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 1,
+  "agregados": 0,
   "total": 594,
   "pendientes": 59,
   "estaciones": {
@@ -384,11 +384,11 @@
     },
     "estacion_arirai": {
       "codigo": "2000086029",
-      "paginas": 1,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 15,
-      "recuperados": 1,
-      "faltantesAntes": 1,
+      "registrosConsultados": 0,
+      "recuperados": 0,
+      "faltantesAntes": 0,
       "faltantesDespues": 0,
       "fechasPendientes": []
     }

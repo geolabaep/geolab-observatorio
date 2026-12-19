@@ -39830,16 +39830,16 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
       rosario: {
-        nivel: 8.21,
-        variacion: -0.19,
+        nivel: 8.52,
+        variacion: 0.12,
         fecha: "2026-12-19",
         minimo: {
           nivel: -0.62,
           fecha: "2024-10-30"
         },
         maximo: {
-          nivel: 8.4,
-          fecha: "2026-12-18"
+          nivel: 8.52,
+          fecha: "2026-12-19"
         },
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
@@ -40139,9 +40139,9 @@ const DMH_AUTO_SEEDS = [
         estado: "antiguo"
       },
       estacion_arirai: {
-        nivel: 5.43,
-        variacion: 0.06,
-        fecha: "2026-12-18",
+        nivel: 5.48,
+        variacion: 0.05,
+        fecha: "2026-12-19",
         minimo: {
           nivel: 2.06,
           fecha: "2024-10-09"
