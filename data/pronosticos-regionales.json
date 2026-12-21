@@ -19,13 +19,13 @@
         "nivel": 7.72
       }
     ],
-    "retrievedAt": "2026-12-21T12:41:55.761686+00:00"
+    "retrievedAt": "2026-12-21T12:56:00.421109+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-21T12:41:55.761686+00:00",
+    "retrievedAt": "2026-12-21T12:56:00.421109+00:00",
     "points": [
       {
         "fecha": "2026-12-22",
@@ -86,7 +86,7 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-21T12:41:55.761686+00:00",
+    "retrievedAt": "2026-12-21T12:56:00.421109+00:00",
     "points": [
       {
         "fecha": "2026-12-22",
@@ -110,12 +110,12 @@
       },
       {
         "fecha": "2026-12-26",
-        "precipitation_sum": 9.5,
+        "precipitation_sum": 0.9,
         "precipitation_probability_max": 65
       },
       {
         "fecha": "2026-12-27",
-        "precipitation_sum": 17.2,
+        "precipitation_sum": 27.6,
         "precipitation_probability_max": 76
       },
       {
@@ -143,7 +143,7 @@
     "points": [],
     "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-21T12:41:55.761686+00:00",
+  "checkedAt": "2026-12-21T12:56:00.421109+00:00",
   "errors": {
     "ina": "Informe INA fuera de vigencia"
   }
