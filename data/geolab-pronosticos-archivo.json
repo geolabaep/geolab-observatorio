@@ -4521,6 +4521,127 @@
       "created": "2026-12-22T11:39:48.734Z",
       "model": "mediana7-v1",
       "maeRetrospective": 0.17119047619047617
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-23",
+      "h": 1,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.017444444444444433
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-24",
+      "h": 2,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.031235955056179744
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-25",
+      "h": 3,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.04693181818181815
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-26",
+      "h": 4,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.06034482758620686
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-27",
+      "h": 5,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.07813953488372084
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-28",
+      "h": 6,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.09623529411764697
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-22",
+      "date": "2026-12-29",
+      "h": 7,
+      "level": 1.52,
+      "base": 1.52,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.11166666666666657
+    },
+    {
+      "id": "puerto_murtinho",
+      "origin": "2026-12-22",
+      "date": "2026-12-23",
+      "h": 1,
+      "level": 7.48,
+      "base": 7.35,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.08936507936507948
+    },
+    {
+      "id": "puerto_murtinho",
+      "origin": "2026-12-22",
+      "date": "2026-12-24",
+      "h": 2,
+      "level": 7.61,
+      "base": 7.35,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.1343548387096776
+    },
+    {
+      "id": "puerto_murtinho",
+      "origin": "2026-12-22",
+      "date": "2026-12-25",
+      "h": 3,
+      "level": 7.74,
+      "base": 7.35,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.19491803278688555
+    },
+    {
+      "id": "puerto_murtinho",
+      "origin": "2026-12-22",
+      "date": "2026-12-26",
+      "h": 4,
+      "level": 7.87,
+      "base": 7.35,
+      "created": "2026-12-22T19:00:09.114Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.2708333333333337
     }
   ]
 }
