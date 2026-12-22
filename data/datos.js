@@ -41038,9 +41038,9 @@ const DMH_AUTO_SEEDS = [
     fecha: "2026-12-22",
     estaciones: {
       puerto_ladario: {
-        nivel: 1.53,
+        nivel: 1.52,
         variacion: -0.01,
-        fecha: "2026-12-21",
+        fecha: "2026-12-22",
         minimo: {
           nivel: -0.68,
           fecha: "2024-10-16"
@@ -41052,9 +41052,9 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
       puerto_murtinho: {
-        nivel: 7.36,
-        variacion: 0.04,
-        fecha: "2026-12-21",
+        nivel: 7.35,
+        variacion: -0.01,
+        fecha: "2026-12-22",
         minimo: {
           nivel: 0.53,
           fecha: "2024-10-24"
@@ -41066,9 +41066,9 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
       caceres: {
-        nivel: 2.62,
-        variacion: 0.03,
-        fecha: "2026-12-21",
+        nivel: 2.64,
+        variacion: 0.02,
+        fecha: "2026-12-22",
         minimo: {
           nivel: 0.26,
           fecha: "2021-09-27"
