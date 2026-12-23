@@ -3606,6 +3606,12 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
   },
   {
+    "id": "cde",
+    "fecha": "2026-12-20",
+    "nivel": 32.59,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
     "id": "puerto_ladario",
     "fecha": "2026-12-20",
     "nivel": 1.54,
