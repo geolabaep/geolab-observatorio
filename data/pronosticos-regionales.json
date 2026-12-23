@@ -19,13 +19,13 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-23T06:28:58.496783+00:00"
+    "retrievedAt": "2026-12-23T11:23:02.533927+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-23T06:28:58.496783+00:00",
+    "retrievedAt": "2026-12-23T11:23:02.533927+00:00",
     "points": [
       {
         "fecha": "2026-12-24",
@@ -86,7 +86,7 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-23T06:28:58.496783+00:00",
+    "retrievedAt": "2026-12-23T11:23:02.533927+00:00",
     "points": [
       {
         "fecha": "2026-12-24",
@@ -100,27 +100,27 @@
       },
       {
         "fecha": "2026-12-26",
-        "precipitation_sum": 2.1,
+        "precipitation_sum": 8.7,
         "precipitation_probability_max": 68
       },
       {
         "fecha": "2026-12-27",
-        "precipitation_sum": 15.4,
+        "precipitation_sum": 24.0,
         "precipitation_probability_max": 85
       },
       {
         "fecha": "2026-12-28",
-        "precipitation_sum": 19.7,
+        "precipitation_sum": 18.5,
         "precipitation_probability_max": 79
       },
       {
         "fecha": "2026-12-29",
-        "precipitation_sum": 12.6,
+        "precipitation_sum": 2.2,
         "precipitation_probability_max": 49
       },
       {
         "fecha": "2026-12-30",
-        "precipitation_sum": 19.8,
+        "precipitation_sum": 16.2,
         "precipitation_probability_max": 55
       }
     ],
@@ -138,10 +138,10 @@
     "status": "available",
     "issued": "2026-12-22",
     "source": "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-    "retrievedAt": "2026-12-23T06:28:58.496783+00:00",
+    "retrievedAt": "2026-12-23T11:23:02.533927+00:00",
     "summary": "El río Paraguay se observa en franco ascenso en aguas altas en Puerto Pilcomayo y en Formosa , en sintonía con el tránsito de onda de crecida significativa en curso, por efecto de las lluvias abundantes registradas en el tramo medio e inferior desde la última década noviembre. Actualmente, se observa notoria excedencia de los niveles de Alerta y Evacuación tanto en Puerto Pilcomayo , como en Formosa . Durante los próximos 7 días se espera que continúe en ascenso en aguas altas , puesto las últimas lluvias registradas. Asimismo, durante los próximos 15 días todavía es probable observar eventos de precipitación , aunque de menor magnitud. Por l",
     "points": []
   },
-  "checkedAt": "2026-12-23T06:28:58.496783+00:00",
+  "checkedAt": "2026-12-23T11:23:02.533927+00:00",
   "errors": {}
 }
