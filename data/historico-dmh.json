@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php",
-  "actualizadoEn": "2026-12-27T12:09:12.081Z",
+  "actualizadoEn": "2026-12-27T17:55:32.744Z",
   "boletines": [
     {
       "fecha": "2026-07-20",
@@ -41661,7 +41661,7 @@
       "estaciones": {
         "puerto_ladario": {
           "nivel": 1.43,
-          "variacion": -0.03,
+          "variacion": -0.02,
           "fecha": "2026-12-27",
           "minimo": {
             "nivel": -0.68,
@@ -41675,7 +41675,7 @@
         },
         "puerto_murtinho": {
           "nivel": 7.14,
-          "variacion": -0.14,
+          "variacion": -0.08,
           "fecha": "2026-12-27",
           "minimo": {
             "nivel": 0.53,
@@ -41689,7 +41689,7 @@
         },
         "caceres": {
           "nivel": 2.53,
-          "variacion": -0.04,
+          "variacion": -0.03,
           "fecha": "2026-12-27",
           "minimo": {
             "nivel": 0.26,
@@ -41912,9 +41912,9 @@
           "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
         },
         "cde": {
-          "nivel": 32.71,
-          "variacion": -0.37,
-          "fecha": "2026-12-25",
+          "nivel": 31.53,
+          "variacion": -1.18,
+          "fecha": "2026-12-26",
           "minimo": {
             "nivel": 2.71,
             "fecha": "2021-07-05"
@@ -42038,9 +42038,9 @@
           "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
         },
         "encarnacion": {
-          "nivel": 10.26,
-          "variacion": 0.09,
-          "fecha": "2026-12-25",
+          "nivel": 10.28,
+          "variacion": 0.02,
+          "fecha": "2026-12-26",
           "minimo": {
             "nivel": 3.1,
             "fecha": "2026-04-11"
