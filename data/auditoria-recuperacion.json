@@ -1,50 +1,44 @@
 {
-  "actualizadoEn": "2026-12-28T11:41:58.152Z",
+  "actualizadoEn": "2026-12-28T22:13:11.981Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
   "desde": "2026-11-29",
   "hasta": "2026-12-28",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 2,
+  "agregados": 0,
   "total": 699,
-  "pendientes": 53,
+  "pendientes": 50,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
-      "paginas": 2,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 30,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-28"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "puerto_murtinho": {
       "codigo": "2000082002",
-      "paginas": 2,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 30,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-28"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "caceres": {
       "codigo": "2000082003",
-      "paginas": 2,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 2,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-28"
-      ]
+      "registrosConsultados": 0,
+      "recuperados": 0,
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "isla_margarita": {
       "codigo": "2000086009",
@@ -313,8 +307,8 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 4,
+      "recuperados": 0,
+      "faltantesAntes": 3,
       "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-04",
