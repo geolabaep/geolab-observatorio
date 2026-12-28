@@ -8822,6 +8822,61 @@
       "created": "2026-12-28T11:42:21.313Z",
       "model": "mediana7-v1",
       "maeRetrospective": 0.18559523809523792
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-28",
+      "date": "2026-12-29",
+      "h": 1,
+      "level": 1.42,
+      "base": 1.43,
+      "created": "2026-12-28T22:13:33.288Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.01666666666666666
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-28",
+      "date": "2026-12-30",
+      "h": 2,
+      "level": 1.41,
+      "base": 1.43,
+      "created": "2026-12-28T22:13:33.288Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.02999999999999999
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-28",
+      "date": "2026-12-31",
+      "h": 3,
+      "level": 1.4,
+      "base": 1.43,
+      "created": "2026-12-28T22:13:33.288Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.04579545454545452
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-28",
+      "date": "2027-01-01",
+      "h": 4,
+      "level": 1.39,
+      "base": 1.43,
+      "created": "2026-12-28T22:13:33.288Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.061149425287356285
+    },
+    {
+      "id": "puerto_ladario",
+      "origin": "2026-12-28",
+      "date": "2027-01-02",
+      "h": 5,
+      "level": 1.38,
+      "base": 1.43,
+      "created": "2026-12-28T22:13:33.288Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.07825581395348832
     }
   ]
 }
