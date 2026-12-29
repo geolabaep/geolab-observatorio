@@ -9449,6 +9449,83 @@
       "created": "2026-12-29T10:41:57.191Z",
       "model": "mediana7-v1",
       "maeRetrospective": 0.09592105263157906
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2026-12-30",
+      "h": 1,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.023777777777777783
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2026-12-31",
+      "h": 2,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.04370786516853942
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2027-01-01",
+      "h": 3,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.0686363636363637
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2027-01-02",
+      "h": 4,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.09517241379310344
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2027-01-03",
+      "h": 5,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.1253488372093023
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2027-01-04",
+      "h": 6,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.1555294117647059
+    },
+    {
+      "id": "estacion_arirai",
+      "origin": "2026-12-29",
+      "date": "2027-01-05",
+      "h": 7,
+      "level": 5.65,
+      "base": 5.65,
+      "created": "2026-12-29T19:48:32.379Z",
+      "model": "mediana7-v1",
+      "maeRetrospective": 0.1863095238095237
     }
   ]
 }
