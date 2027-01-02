@@ -4410,6 +4410,12 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
   },
   {
+    "id": "cde",
+    "fecha": "2026-12-30",
+    "nivel": 27.31,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
     "id": "cerrito",
     "fecha": "2026-12-30",
     "nivel": 7,
@@ -4546,5 +4552,35 @@
     "fecha": "2026-12-30",
     "nivel": 9.3,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086211&page=1"
+  },
+  {
+    "id": "cde",
+    "fecha": "2026-12-31",
+    "nivel": 25.45,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
+    "id": "encarnacion",
+    "fecha": "2026-12-31",
+    "nivel": 10.19,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086297&page=1"
+  },
+  {
+    "id": "estacion_arirai",
+    "fecha": "2026-12-31",
+    "nivel": 5.62,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086029&page=1"
+  },
+  {
+    "id": "bahia_negra",
+    "fecha": "2027-01-01",
+    "nivel": 4.97,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086033&page=1"
+  },
+  {
+    "id": "estacion_arirai",
+    "fecha": "2027-01-01",
+    "nivel": 5.59,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086029&page=1"
   }
 ]
